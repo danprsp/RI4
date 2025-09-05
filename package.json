@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "modulo_cadastro": "file:modulo_cadastro"
+  }
+}
